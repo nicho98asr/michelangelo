@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Michelangelo</title>
+  <desc>Copyright (c) 2026 Nicho98asr. Tutti i diritti riservati. sha256:165b2f8e9598eaf4ff5ff700f1b4453b4a79b0be2fc173e6be6ff20583ff2a79</desc>
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description>
+        <dc:creator>Nicho98asr</dc:creator>
+        <dc:rights>Copyright (c) 2026 Nicho98asr. All rights reserved.</dc:rights>
+        <dc:date>2026-12-05</dc:date>
+        <dc:identifier>sha256:165b2f8e9598eaf4ff5ff700f1b4453b4a79b0be2fc173e6be6ff20583ff2a79</dc:identifier>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <rect width="32" height="32" rx="7" fill="#100C14"/>
+  <rect x="3.5" y="3.5" width="25" height="25" rx="5" fill="#2A2140"/>
+  <rect x="6" y="6" width="20" height="20" rx="3" fill="#E7DCC8"/>
+  <path d="M10 22.2V10.4L16 16.6L22 10.4V22.2" fill="none" stroke="#C4784A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="16" cy="8.2" r="1.35" fill="#E6A15C"/>
+</svg>

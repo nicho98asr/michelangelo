@@ -1,0 +1,11 @@
+# Michelangelo
+
+Macchina a 16 bit. Per avviarla:
+
+```
+node avvia.mjs
+```
+
+Si apre nel browser su http://127.0.0.1:4173.
+
+F5 esegue, F10 un passo, Ctrl+Invio compila.

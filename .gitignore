@@ -1,0 +1,15 @@
+# Segreti e ambiente
+.env
+.env.*
+*.local
+
+# Registro privato delle marche di paternità (resta solo in locale, non va nel repo)
+PROVE-PATERNITA-PRIVATE.md
+
+# Sistema e strumenti
+.DS_Store
+Thumbs.db
+node_modules/
+.idea/
+.vscode/
+*.log
